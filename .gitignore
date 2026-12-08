@@ -53,3 +53,31 @@ dist/
 # Sensitive files
 secrets.json
 credentials.json
+
+# Environment configuration template
+!.env.example
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Python linting and type checking
+.mypy_cache/
+.ruff_cache/
+
+# Azure local configuration
+.azure/
+.azureml/
+
+# Private keys and certificates
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Local Kubernetes credentials
+kubeconfig
+.kube/
